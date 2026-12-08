@@ -1,8 +1,8 @@
 class Ccfind < Formula
   desc "Find and resume Claude Code sessions across every directory"
   homepage "https://github.com/erango/ccfind"
-  url "https://github.com/erango/ccfind/archive/refs/tags/v0.3.0.tar.gz"
-  sha256 "a204bc4b993900be8519a8ab23e6034fe149dbed4131f114873575ae8926462e"
+  url "https://github.com/erango/ccfind/archive/refs/tags/v0.3.1.tar.gz"
+  sha256 "7870c4e180560bf06963a644810a9630303eeb518a2ee49770d255daacc73c3f"
   license "MIT"
 
   depends_on "jq"
