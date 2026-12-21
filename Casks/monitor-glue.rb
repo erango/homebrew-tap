@@ -1,6 +1,6 @@
 cask "monitor-glue" do
-  version "1.5.0"
-  sha256 "6034239cbade4e48d041c3686b3a3d49b83ccbab341e41866c5c6b1129988f7e"
+  version "1.6.0"
+  sha256 "8d67d7b1554893236be66ab9655e3df251f847c6772395c254b484cacb7ad8af"
 
   url "https://github.com/erango/monitor-glue/releases/download/v#{version}/MonitorGlue.zip"
   name "Monitor Glue"
