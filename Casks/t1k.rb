@@ -1,6 +1,6 @@
 cask "t1k" do
-  version "0.1.40"
-  sha256 "85eedb36710dfc5da6a5d71ff69909b59a6bd8ebfd8b0dd11df79bfb87a4b1f4"
+  version "0.1.41"
+  sha256 "18753236144e6330589da80431fcc8aa5a61310f6061c7bca82665872528311b"
 
   url "https://github.com/erango/t1k/releases/download/v#{version}/T1K-#{version}.zip"
   name "T1K"
